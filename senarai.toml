@@ -458,6 +458,14 @@ repo = "rilrom/payload-bites"
 kategori = "plugin"
 
 [[entri]]
+repo = "what-works-global/payload-packages"
+kategori = "plugin"
+
+[[entri]]
+repo = "payloadpack/plugins"
+kategori = "plugin"
+
+[[entri]]
 repo = "DennisSnijder/payload-workflow"
 kategori = "plugin"
 
@@ -738,7 +746,7 @@ repo = "peng-xiao-shuai/next-argots"
 kategori = "aplikasi"
 
 [[entri]]
-repo = "paideia-lms/Paideia-legacy-"
+repo = "paideia-lms/Paideia-legacy"
 kategori = "aplikasi"
 
 [[entri]]
