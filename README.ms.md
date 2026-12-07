@@ -21,7 +21,7 @@
 ## Rasmi
 
 - [payloadcms/payload](https://github.com/payloadcms/payload) - ★ 46.1k+ · MIT · 2026-12 — Payload is the open-source, fullstack Next.js framework, giving you instant backend superpowers. Get a full TypeScript backend and admin panel instantly. Use Payload as a headless CMS or for building powerful applications.
-- [payloadcms/website](https://github.com/payloadcms/website) - ★ 640+ · MIT · 2026-11 — The official Next.js website for payloadcms.com.
+- [payloadcms/website](https://github.com/payloadcms/website) - ★ 640+ · MIT · 2026-12 — The official Next.js website for payloadcms.com.
 - [payloadcms/skills](https://github.com/payloadcms/skills) - ★ 170+ · tiada lesen · 2026-08 — Payload Skills to assist AI agents.
 
 ## AI dan ejen
@@ -33,11 +33,11 @@
 ## Pengesahan dan kawalan akses
 
 - [CrawlerCode/payload-authjs](https://github.com/CrawlerCode/payload-authjs) - ★ 200+ · MIT · 2026-11 — A Payload CMS 3 plugin for Auth.js/NextAuth 5.
-- [payload-auth/payload-auth](https://github.com/payload-auth/payload-auth) - ★ 350 · MIT · 2026-08 — Robust Payload CMS plugin to integrate Better-Auth into your projects.
+- [payload-auth/payload-auth](https://github.com/payload-auth/payload-auth) - ★ 340+ · MIT · 2026-08 — Robust Payload CMS plugin to integrate Better-Auth into your projects.
 - [GeorgeHulpoi/payload-totp](https://github.com/GeorgeHulpoi/payload-totp) - ★ 160+ · MIT · 2026-10 — Add an extra security layer to PayloadCMS using a Time-based One-time Password (TOTP).
 - [UPDOT/payload-auth-plugin](https://github.com/UPDOT/payload-auth-plugin) - ★ 310 · MIT · 2026-05 — Authentication plugin for Payload CMS.
 - [delmaredigital/payload-better-auth](https://github.com/delmaredigital/payload-better-auth) - ★ 70+ · MIT · 2026-11 — Better Auth adapter and plugins for Payload CMS.
-- [WilsonLe/payload-oauth2](https://github.com/WilsonLe/payload-oauth2) - ★ 190+ · MIT · 2026-05 — Plugin for PayloadCMS to integrate OAuth2.
+- [WilsonLe/payload-oauth2](https://github.com/WilsonLe/payload-oauth2) - ★ 200 · MIT · 2026-05 — Plugin for PayloadCMS to integrate OAuth2.
 - [thgh/payload-plugin-oauth](https://github.com/thgh/payload-plugin-oauth) - ★ 110+ · MIT · 2026-05 — Add oAuth sign in to your Payload CMS site.
 - [b3nab/payload-better-auth](https://github.com/b3nab/payload-better-auth) - ★ 70+ · AGPL-3.0 · 2026-07 — Better Auth, one plugin away from PayloadCMS.
 - [manutepowa/payload-plugin-masquerade](https://github.com/manutepowa/payload-plugin-masquerade) - ★ 30 · MIT · 2026-11 — Masquerade plugin allow to switch users and surf the site as that user (no password required). That person can switch back to their own user account at any time.
@@ -50,7 +50,7 @@
 
 - [delmaredigital/payload-puck](https://github.com/delmaredigital/payload-puck) - ★ 110+ · MIT · 2026-12 — Puck visual page builder plugin for Payload CMS.
 - [scorpio-99/payload-better-editor](https://github.com/scorpio-99/payload-better-editor) - ★ 110+ · MIT · 2026-09 — Block editor plugin for Payload CMS that adds a side-by-side live-preview iframe and sidebar to the edit view.
-- [Ducksss/payload-components](https://github.com/Ducksss/payload-components) - ★ 50+ · MIT · 2026-11 — Payload Components: registry-backed Payload CMS blocks installed wired, not pasted.
+- [Ducksss/payload-components](https://github.com/Ducksss/payload-components) - ★ 50+ · MIT · 2026-12 — Payload Components: registry-backed Payload CMS blocks installed wired, not pasted.
 - [liderbektas/payload-theme](https://github.com/liderbektas/payload-theme) - ★ 30+ · MIT · 2026-11 — A shadcn-style theme for the Payload CMS admin panel — dashboard with sparklines, ⌘K palette, icon sidebar, live customizer, dark mode. One accent color, 2 lines of setup.
 - [VeiaG/payload-enhanced-sidebar](https://github.com/VeiaG/payload-enhanced-sidebar) - ★ 30+ · tiada lesen · 2026-11 — An enhanced sidebar plugin for Payload CMS that adds a tabbed navigation system to organize collections and globals into logical groups.
 - [WLF-Studios/payload-nested-docs-page-tree](https://github.com/WLF-Studios/payload-nested-docs-page-tree) - ★ 30+ · MIT · 2026-11 — Page tree plugin for Payload nested docs collections.
@@ -70,14 +70,14 @@
 ## Plugin ciri
 
 - [rilrom/payload-bites](https://github.com/rilrom/payload-bites) - ★ 110+ · MIT · 2026-11 — Collection of various bite-sized Payload v3 and v4 plugins and tools.
-- [jhb-software/payload-plugins](https://github.com/jhb-software/payload-plugins) - ★ 100+ · tiada lesen · 2026-11 — A collection of powerful plugins designed to enhance Payload CMS.
+- [jhb-software/payload-plugins](https://github.com/jhb-software/payload-plugins) - ★ 100+ · tiada lesen · 2026-12 — A collection of powerful plugins designed to enhance Payload CMS.
 - [shefing/payload-tools](https://github.com/shefing/payload-tools) - ★ 180+ · Apache-2.0 · 2026-08 — This repository contains a set of powerful plugins designed to enhance your Payload CMS projects. Whether you're managing complex content structures or optimizing the authoring experience, these plugins will help streamline your workflow.
 - [oversightstudio/payload-plugins](https://github.com/oversightstudio/payload-plugins) - ★ 80+ · MIT · 2026-10 — A collection of Payload plugins made by OVERSIGHT.
 - [shaadcode/payload-auditor](https://github.com/shaadcode/payload-auditor) - ★ 80+ · MIT · 2026-10 — Payload CMS plugin for event tracking, auditing, and security. Monitor activities and analyze user behavior.
 - [ahmetskilinc/payload-appointments-plugin](https://github.com/ahmetskilinc/payload-appointments-plugin) - ★ 100+ · tiada lesen · 2026-08 — A plugin to add appointment scheduling to a PayloadCMS App.
 - [elghaied/payload-reserve](https://github.com/elghaied/payload-reserve) - ★ 40+ · MIT · 2026-11 — A full-featured, reusable reservation/booking plugin for Payload CMS 3.x. Designed for salons, clinics, consultants, and any business that needs appointment scheduling with conflict prevention, status workflows, and admin UI components.
 - [Newesissrl/payload-exportcollections-plugin](https://github.com/Newesissrl/payload-exportcollections-plugin) - ★ 40+ · Apache-2.0 · 2026-12 — Provide ability to export collections as CSV or JSON.
-- [focusreactive/payload-plugins](https://github.com/focusreactive/payload-plugins) - ★ 30+ · MIT · 2026-12 — Open-source Payload CMS plugins: A/B testing, GA4 analytics, live SEO analysis, content presets, inline comments, AI translation and scheduled publishing, plus the Ideal CMS starter.
+- [focusreactive/payload-plugins](https://github.com/focusreactive/payload-plugins) - ★ 30+ · MIT · 2026-12 — Ideal CMS: a self-hosted Payload CMS, plus open-source plugins for visual editing and live preview, MCP-ready audit log and editorial workflows for AI agents, A/B testing, SEO, AI translation, scheduling and comments.
 - [wkentdag/payload-plugin-scheduler](https://github.com/wkentdag/payload-plugin-scheduler) - ★ 30+ · MIT · 2026-09 — PayloadCMS plugin for automatic scheduled posts.
 - [pro-laico/atomic-payload](https://github.com/pro-laico/atomic-payload) - ★ 30+ · MIT · 2026-07 — A collection of Payload CMS plugins and tools that can be used to create a website builder in Payload.
 - [what-works-global/payload-packages](https://github.com/what-works-global/payload-packages) - ★ 10+ · tiada lesen · 2026-12 — Plugins for Payload built by What Works.
@@ -93,10 +93,10 @@
 
 ## Storan, media dan carian
 
-- [maximseshuk/payload-storage-bunny](https://github.com/maximseshuk/payload-storage-bunny) - ★ 60 · MIT · 2026-11 — Payload storage adapter for Bunny.net.
+- [maximseshuk/payload-storage-bunny](https://github.com/maximseshuk/payload-storage-bunny) - ★ 60 · MIT · 2026-12 — Payload storage adapter for Bunny.net.
 - [rubix-studios-pty-ltd/payload-typesense](https://github.com/rubix-studios-pty-ltd/payload-typesense) - ★ 30+ · MIT · 2026-12 — A production-ready search plugin that integrates Typesense with Payload CMS, offering fast, typo-tolerant search with real-time synchronization.
+- [PascalEugster/payloadcms-plugin-image-optimizer](https://github.com/PascalEugster/payloadcms-plugin-image-optimizer) - ★ 20+ · MIT · 2026-12 — 🖼️ Automatic image optimization plugin for PayloadCMS 3.x — compress & convert uploads to modern formats (WebP, AVIF) on the fly, including all size variants. Works with cloud storage.
 - [wkentdag/payload-plugin-algolia](https://github.com/wkentdag/payload-plugin-algolia) - ★ 10+ · MIT · 2026-07 — PayloadCMS Algolia search plugin.
-- [PascalEugster/payloadcms-plugin-image-optimizer](https://github.com/PascalEugster/payloadcms-plugin-image-optimizer) - ★ 20+ · MIT · 2026-04 — 🖼️ Automatic image optimization plugin for PayloadCMS 3.x — compress & convert uploads to modern formats (WebP, AVIF) on the fly, including all size variants. Works with cloud storage.
 - [cgilly2fast/plugin-adaptive-bitrate-videos](https://github.com/cgilly2fast/plugin-adaptive-bitrate-videos) - ★ 20+ · MIT · 2026-05 — Payload CMS plugin enabling adaptive bitrate videos across collections. Automatically segments uploads, creates multiple resolutions, and generates HLS manifests. Customizable settings for each collection.
 - [Stianlars1/payload-img-convert](https://github.com/Stianlars1/payload-img-convert) - ★ 10 · MIT · 2026-04 — Payload CMS plugin that automatically converts and resizes uploaded images to WebP, AVIF, or other formats using Sharp.
 
@@ -109,9 +109,9 @@
 ## Templat dan kit permulaan
 
 - [buildlabs-io/next-ecommerce](https://github.com/buildlabs-io/next-ecommerce) - ★ 200+ · MIT · 2026-11 — Free, modern, and accessible e-commerce platform built with Next.js 16 and Payload CMS. Features a dynamic storefront, flexible content management, and a production-ready commerce flow.
-- [buildlabs-io/payload-cms](https://github.com/buildlabs-io/payload-cms) - ★ 120+ · MIT · 2026-11 — Stop building CMS infrastructure from scratch. This starter gives you a full content platform — page builder, blog, forms, redirects, media library, live preview, and SEO — all wired up with Payload 3 + Next.js 16. Just clone, configure, and ship.
+- [buildlabs-io/payload-cms](https://github.com/buildlabs-io/payload-cms) - ★ 130+ · MIT · 2026-11 — Stop building CMS infrastructure from scratch. This starter gives you a full content platform — page builder, blog, forms, redirects, media library, live preview, and SEO — all wired up with Payload 3 + Next.js 16. Just clone, configure, and ship.
 - [fluid-design-io/payload-better-auth-starter](https://github.com/fluid-design-io/payload-better-auth-starter) - ★ 120+ · lesen lain · 2026-10 — A production-ready PayloadCMS starter with Better Auth, modern UI components, and full-stack development tools.
-- [jhb-software/payload-astro-website-template](https://github.com/jhb-software/payload-astro-website-template) - ★ 40+ · tiada lesen · 2026-11 — A fully featured template for building performant and scalable content-driven websites with Payload CMS and Astro.
+- [jhb-software/payload-astro-website-template](https://github.com/jhb-software/payload-astro-website-template) - ★ 40+ · tiada lesen · 2026-12 — A fully featured template for building performant and scalable content-driven websites with Payload CMS and Astro.
 - [delmaredigital/dd-starter](https://github.com/delmaredigital/dd-starter) - ★ 40+ · tiada lesen · 2026-12 — Payload CMS starter template with Puck visual page editing, page-tree, and Better Auth.
 - [mikecebul/bases](https://github.com/mikecebul/bases) - ★ 40+ · MIT · 2026-11 — This is a small business marketing website that is my main template.
 - [slavanossar/nuxt-payload-template](https://github.com/slavanossar/nuxt-payload-template) - ★ 30+ · tiada lesen · 2026-12 — nuxt 4 + payload 3 + typescript + pinia + tailwind + vercel + mux.
